@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home page - Adam Zuzo</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FBF6EE;color:#111111;font-family:'Schibsted Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}a:hover{color:inherit;opacity:.82}
+.m{font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:.04em;color:#5C5850}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+.h2{margin:0;font-weight:500;font-size:clamp(40px,5.6vw,80px);line-height:.94;letter-spacing:-.05em}
+.card{background:#F1EADF;border:1px solid #E4DACA;border-radius:16px;box-sizing:border-box}
+.dark{background:#111111;color:#FBF6EE;border-radius:16px;box-sizing:border-box}
+.for{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:500;padding:4px 12px 4px 4px;border-radius:999px;background:#7FC7A0;color:#111111;white-space:nowrap}
+.for b{font-family:'Geist Mono',monospace;font-weight:400;letter-spacing:.06em;padding:3px 7px;border-radius:999px;background:#111111;color:#7FC7A0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;background:#111111;color:#FBF6EE;font-weight:500;font-size:16px;box-sizing:border-box}
+.btn.alt{background:transparent;color:#111111;border:1px solid #CFC5B3}
+.btn.inv{background:#FBF6EE;color:#111111}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:6px 12px;border-radius:999px;background:#FBF6EE;border:1px solid #E4DACA;color:#111111}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+.pm{display:inline-block;font-size:24px;color:#5C5850}details[open] .pm{transform:rotate(45deg)}
+</style>
+</helmet>
+<div style="width: 100%; padding: 14px 0 40px; display: flex; flex-direction: column; gap: 96px">
+
+<div style="display: flex; flex-direction: column; gap: 56px">
+<header class="wrap" style="width: 100%">
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 8px 8px 20px; border: 1px solid #E4DACA; border-radius: 999px; background: #F5EEE2">
+<a href="#top" style="display: flex; align-items: center; gap: 10px">
+<span style="width: 32px; height: 32px; border-radius: 10px; background: #111111; color: #FBF6EE; display: grid; place-items: center; font-size: 12px; font-weight: 600">AZ</span>
+<span style="display: flex; flex-direction: column; gap: 2px; line-height: 1.05"><span style="font-weight: 600; font-size: 16px">Adam Zuzo</span><span style="font-size: 11px; color: #5C5850">Data &amp; AI Consultant</span></span>
+</a>
+<div style="display: flex; flex-wrap: wrap; gap: 2px; padding: 3px; border-radius: 999px; border: 1px solid #E4DACA; background: #FBF6EE; font-size: 14px">
+<a href="#services" style="padding: 8px 14px; border-radius: 999px; background: #111111; color: #FBF6EE">Services</a>
+<a href="#work" style="padding: 8px 14px; border-radius: 999px; color: #4E4A44">Work</a>
+<a href="#about" style="padding: 8px 14px; border-radius: 999px; color: #4E4A44">About</a>
+<a href="#faq" style="padding: 8px 14px; border-radius: 999px; color: #4E4A44">FAQ</a>
+</div>
+<div style="display: flex; align-items: center; gap: 6px">
+<a href="#top" aria-label="Polska wersja" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #E4DACA; background: #FBF6EE; display: grid; place-items: center; font-family: 'Geist Mono', monospace; font-size: 12px">PL</a>
+<a href="#contact" class="btn" style="min-height: 44px; padding: 0 18px 0 12px; font-size: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #7FC7A0"></span>Free intro</a>
+</div>
+</nav>
+</header>
+
+<section id="top" class="wrap" style="width: 100%; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 32px">
+<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<h1 style="margin: 0; font-weight: 500; font-size: clamp(44px, 7.4vw, 108px); line-height: .95; letter-spacing: -.045em">Data &amp; AI that<br>pays for itself.</h1>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 14px; font-weight: 500">
+<span style="color: #5C5850; font-weight: 400; margin-right: 4px">Specialized in</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: #111111; color: #FBF6EE">AI apps</span>
+<span style="padding: 7px 14px; border-radius: 999px; border: 1px solid #CFC5B3">Automations</span>
+<span style="padding: 7px 14px; border-radius: 999px; border: 1px solid #CFC5B3">Ads &amp; revenue data</span>
+<span style="padding: 7px 14px; border-radius: 999px; border: 1px solid #CFC5B3">Cloud costs</span>
+<span style="padding: 7px 14px; border-radius: 999px; border: 1px solid #CFC5B3">Training</span>
+</div>
+</div>
+<img src="/_blob/b0e7a85a363848b6960c86088ca396fd" alt="Adam Zuzo" style="flex: 0 1 300px; width: 300px; max-width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; filter: grayscale(1) contrast(1.05)">
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
+<a href="#contact" class="btn" style="min-height: 54px; padding: 0 26px">Book a free 45-min intro <span aria-hidden="true">↗</span></a>
+<div style="display: flex; flex-direction: column; gap: 8px; width: 100%">
+<span class="m">Which one are you? Each link opens its own page.</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 10px">
+<a href="Service.dc.html" class="btn alt" style="font-size: 15px; padding: 0 18px">I run a small business <span aria-hidden="true">→</span></a>
+<a href="Service.dc.html" class="btn alt" style="font-size: 15px; padding: 0 18px">I need a consultant <span aria-hidden="true">→</span></a>
+<a href="Service.dc.html" class="btn alt" style="font-size: 15px; padding: 0 18px">I want training or mentoring <span aria-hidden="true">→</span></a>
+</div>
+</div>
+</div>
+<p style="flex: 0 1 380px; margin: 0; font-size: 19px; line-height: 1.38; font-weight: 500; letter-spacing: -.01em">I build the data and AI systems revenue runs on - ~1.5 TB of raw logs a day in production. Apps and automations for small businesses, consulting for data teams, AWS and Claude training. Same engineering, scoped to fit.</p>
+</div>
+</section>
+
+<section aria-label="Proof in short" class="wrap" style="width: 100%; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 20px 24px; border-radius: 16px; border: 1px solid #E4DACA">
+<span class="m" style="letter-spacing: .06em">WHERE MY WORK HAS RUN</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{logos}}" as="l" hint-placeholder-count="8"><span class="chip" style="font-weight: 500">{{l}}</span></sc-for>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<sc-for list="{{facts}}" as="f" hint-placeholder-count="4">
+<div class="card" style="flex: 1 1 240px; min-width: 0; padding: 22px 24px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-size: 30px; font-weight: 500; letter-spacing: -.04em; line-height: 1.05">{{f.v}}</span>
+<span style="font-size: 14px; line-height: 1.4; color: #4E4A44">{{f.l}}</span>
+</div>
+</sc-for>
+</div>
+</section>
+</div>
+
+<section id="services" class="wrap" style="width: 100%; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 10px"><span class="m">(01)</span><h2 class="h2">How I can<br>help you.</h2></div>
+<p style="margin: 0; max-width: 40ch; font-size: 16px; line-height: 1.5; font-weight: 500; color: #4E4A44">Three ways to work together. Every one starts with the same free 45-minute call, and every one has a written scope and an end date before it starts.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: stretch">
+<sc-for list="{{offers}}" as="o" hint-placeholder-count="3">
+<article class="dark" style="flex: 1 1 340px; min-width: 0; padding: 28px; display: flex; flex-direction: column; gap: 18px">
+<span class="for" style="align-self: flex-start"><b>FOR</b>{{o.tag}}</span>
+<h3 style="margin: 0; font-weight: 500; font-size: 32px; line-height: 1.02; letter-spacing: -.04em">{{o.title}}</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #CFC8BC">{{o.pitch}}</p>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{o.points}}" as="p" hint-placeholder-count="3"><div style="display: flex; gap: 12px; padding: 11px 0; border-top: 1px solid #2E2E2E; font-size: 14px; line-height: 1.4"><span style="color: #7FC7A0" aria-hidden="true">+</span><span>{{p}}</span></div></sc-for>
+</div>
+<p style="margin: 0; padding-top: 12px; border-top: 1px solid #2E2E2E; font-size: 14px; line-height: 1.45; font-weight: 600"><span class="m" style="color: #BDB6AA; display: block; margin-bottom: 4px; font-weight: 400">HOW IT ENDS</span>{{o.ends}}</p>
+<div style="margin-top: auto; padding-top: 6px; display: flex; flex-wrap: wrap; gap: 8px">
+<a href="Service.dc.html" class="btn inv" style="flex: 1 1 auto; font-size: 15px">See the full offer <span aria-hidden="true">→</span></a>
+<a href="#contact" class="btn" style="border: 1px solid #3A3A3A; font-size: 15px">Book a call</a>
+</div>
+</article>
+</sc-for>
+</div>
+</section>
+
+<section id="work" class="wrap" style="width: 100%; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; padding-bottom: 16px">
+<div style="display: flex; flex-direction: column; gap: 10px"><span class="m">(02)</span><h2 class="h2">Selected work.</h2></div>
+<p style="margin: 0; max-width: 36ch; font-size: 16px; line-height: 1.45; font-weight: 500; color: #4E4A44">Six systems, from a one-person practice to ~1.5 TB of raw logs a day. The FOR chip on each one opens the offer it belongs to.</p>
+</div>
+<article class="dark" style="display: flex; flex-wrap: wrap; overflow: hidden">
+<div style="flex: 1.2 1 440px; min-width: 0; background: #222222; padding: 14px; box-sizing: border-box"><img src="/_blob/f931fe74ac26d65d1757370e1fa7dae3" alt="MovePhysiQ app screenshot" style="display: block; width: 100%; height: 420px; object-fit: contain; border-radius: 10px; background: #111111"></div>
+<div style="flex: 1 1 360px; min-width: 0; padding: 36px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip" style="border-color: transparent">Paying client</span><a href="Service.dc.html" class="for"><b>FOR</b>Small businesses &amp; solo founders →</a></div>
+<h3 style="margin: 0; font-weight: 500; font-size: 52px; line-height: .95; letter-spacing: -.045em">MovePhysiQ</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #CFC8BC">A premium patient platform for a physiotherapy practice, built for a paying client. One calm system replaces spreadsheets for the patient - and gives the therapist a single place to run the whole collaboration.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 6px"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Supabase</span><span class="chip">Vercel</span><span class="chip">Playwright</span></div>
+</div>
+</article>
+<article class="card" style="border: 1.5px solid #111111; padding: 34px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span class="chip">Data platform | AdTech</span><a href="Service.dc.html" class="for"><b>FOR</b>Enterprises &amp; consulting →</a></div>
+<h3 style="margin: 0; font-weight: 500; font-size: 52px; line-height: .98; letter-spacing: -.045em; max-width: 18ch">Ads &amp; Revenue Data Platform @ Fandom</h3>
+<p style="margin: 0; max-width: 78ch; font-size: 15px; line-height: 1.6; color: #4E4A44">Ads performance and revenue data from ~1.5 TB of raw logs a day, turned into self-serve analytics the monetization teams run on: which ads earned what, where, and when. Brand-safety data feeds dynamic ads, and monitoring keeps the reporting stack healthy.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="dark" style="border-radius: 12px; padding: 14px 18px; min-width: 150px; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 28px; font-weight: 500; letter-spacing: -.04em">~1.5 TB/day</span><span style="font-size: 12px; color: #BDB6AA">raw ad logs in production</span></span>
+<span class="chip" style="border-radius: 12px; padding: 14px 18px; min-width: 150px; flex-direction: column; align-items: flex-start; gap: 2px"><span style="font-size: 28px; font-weight: 500; letter-spacing: -.04em">Self-serve</span><span style="font-size: 12px; color: #5C5850">revenue &amp; ads analytics for monetization teams</span></span>
+<span class="chip" style="border-radius: 12px; padding: 14px 18px; min-width: 150px; flex-direction: column; align-items: flex-start; gap: 2px"><span style="font-size: 28px; font-weight: 500; letter-spacing: -.04em">Brand safety</span><span style="font-size: 12px; color: #5C5850">data feeding dynamic ads</span></span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; padding-top: 16px; border-top: 1px solid #E4DACA">
+<span class="m">HOW THE DATA FLOWS - animated diagram, unchanged</span>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<sc-for list="{{flow}}" as="s" hint-placeholder-count="6"><span class="chip" style="border-radius: 10px; padding: 9px 12px"><span class="m">{{s.n}}</span>{{s.t}}</span></sc-for>
+</div>
+</div>
+</article>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<sc-for list="{{small}}" as="w" hint-placeholder-count="4">
+<article class="card" style="flex: 1 1 400px; min-width: 0; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px"><span class="m">{{w.cat}}</span><a href="Service.dc.html" class="for"><b>FOR</b>{{w.who}} →</a></div>
+<h4 style="margin: 0; font-size: 26px; font-weight: 500; line-height: 1.1; letter-spacing: -.035em">{{w.title}}</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4E4A44">{{w.body}}</p>
+</article>
+</sc-for>
+</div>
+<div class="dark" style="margin-top: 12px; padding: 36px 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; background: #7FC7A0; color: #111111">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-weight: 500; font-size: 40px; line-height: 1; letter-spacing: -.04em">Want something like this?</h3>
+<p style="margin: 0; max-width: 58ch; font-size: 16px; line-height: 1.5">Tell me what you are trying to fix. 45 minutes, free, and you leave with a written next step - whether or not you hire me.</p>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px">
+<a href="#contact" class="btn" style="min-height: 54px; padding: 0 26px">Book a free 45-min intro <span aria-hidden="true">↗</span></a>
+<a href="#contact" style="font-size: 15px; font-weight: 500; border-bottom: 1.5px solid #111111; padding-bottom: 2px">Or send me the problem in 2 minutes →</a>
+</div>
+</div>
+</section>
+
+<section id="process" class="wrap" style="width: 100%; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 10px"><span class="m">(03)</span><h2 class="h2">How it works.</h2></div>
+<p style="margin: 0; max-width: 36ch; font-size: 16px; line-height: 1.45; font-weight: 500; color: #4E4A44">The same four steps for an app, a consulting engagement or a workshop.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<sc-for list="{{steps}}" as="s" hint-placeholder-count="4">
+<div class="card" style="flex: 1 1 250px; min-width: 0; padding: 26px; display: flex; flex-direction: column; gap: 12px">
+<span class="m" style="color: #2F7A55">{{s.n}}</span>
+<h3 style="margin: 0; font-size: 24px; font-weight: 500; line-height: 1.1; letter-spacing: -.03em">{{s.t}}</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4E4A44">{{s.d}}</p>
+</div>
+</sc-for>
+</div>
+<p class="dark" style="margin: 0; padding: 22px 28px; font-size: 18px; font-weight: 500; line-height: 1.4"><span class="m" style="color: #BDB6AA; margin-right: 12px">HOW IT ENDS</span>Every engagement has a written scope and an end date before it starts.</p>
+</section>
+
+<section id="about" class="wrap" style="width: 100%; display: flex; flex-wrap: wrap; gap: 12px">
+<div style="flex: 1 1 380px; min-width: 0; min-height: 520px; position: relative; border-radius: 16px; overflow: hidden; background: #222222">
+<img src="/_blob/e0339cc795743aa708aee5db0c32ffe5" alt="Adam Zuzo" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1)">
+<div style="position: absolute; inset: 0; background: rgba(17,17,17,.38)"></div>
+<div style="position: absolute; inset: 0; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; color: #FBF6EE">
+<div style="display: flex; flex-direction: column; gap: 10px"><span class="m" style="color: #FBF6EE">(04)</span><h2 class="h2" style="font-size: clamp(40px, 5vw, 72px)">Why trust me.</h2></div>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #7FC7A0"></span>Poznan / Warsaw | remote-friendly</span>
+</div>
+</div>
+<div style="flex: 1.3 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div class="card" style="padding: 28px; display: flex; flex-direction: column; gap: 10px"><span class="m">IN SHORT</span><p style="margin: 0; font-size: 20px; line-height: 1.4; font-weight: 500; letter-spacing: -.01em">I work on the data that tells a business where its money comes from - then make it faster, cheaper and AI-ready. At Fandom that is ~1.5 TB of raw logs a day. For a small business it is one app that replaces a spreadsheet. Same engineering, different size.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<div class="card" style="flex: 1 1 220px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<span style="display: flex; flex-direction: column"><span style="font-size: 40px; font-weight: 500; letter-spacing: -.04em">~1.5 TB<span style="font-size: 16px; color: #5C5850"> /day</span></span><span style="font-size: 13px; color: #4E4A44">of raw logs processed</span></span>
+<span style="display: flex; flex-direction: column"><span style="font-size: 40px; font-weight: 500; letter-spacing: -.04em">18<span style="font-size: 16px; color: #5C5850"> people</span></span><span style="font-size: 13px; color: #4E4A44">in the academy teams I led</span></span>
+</div>
+<div class="card" style="flex: 1 1 220px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<span class="m">CERTIFICATIONS</span>
+<span style="font-size: 16px; font-weight: 500; line-height: 1.3">AWS Certified Solutions Architect<span style="display: block; font-size: 13px; font-weight: 400; color: #4E4A44">+ Data Analytics - Specialty</span></span>
+<span style="font-size: 16px; font-weight: 500; line-height: 1.3; color: #5C5850">Claude Certified Architect<span style="display: block; font-family: 'Geist Mono', monospace; font-size: 11px; color: #2F7A55">EXPECTED 2026</span></span>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<div class="dark" style="flex: 1 1 220px; padding: 24px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 22px; font-weight: 500; letter-spacing: -.02em">Active speaker</span><span style="font-size: 13px; line-height: 1.45; color: #BDB6AA">SysOps/DevOps Polska | AWS Community Day | community meetups</span></div>
+<div class="dark" style="flex: 1 1 220px; padding: 24px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 22px; font-weight: 500; letter-spacing: -.02em">2 tech communities co-led</span><span style="font-size: 13px; line-height: 1.45; color: #BDB6AA">Claude Community Poznan | AWS Poznan &amp; Poland Community</span></div>
+</div>
+</div>
+</section>
+
+<section id="community" class="wrap" style="width: 100%; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px; padding-bottom: 8px">
+<h2 style="margin: 0; font-weight: 500; font-size: 40px; letter-spacing: -.04em">Community and tech stack.</h2>
+<span class="m">(05) (06) - both sections stay as they are today, moved below the sales content</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<div class="card" style="flex: 1 1 300px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span class="m">CO-LEADER</span><span style="font-size: 22px; font-weight: 500; letter-spacing: -.02em">Claude Community Poznan</span><span style="font-size: 14px; line-height: 1.5; color: #4E4A44">Meetups for engineers building with Claude - agents, MCP, Claude Code in real teams.</span></div>
+<div class="card" style="flex: 1 1 300px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span class="m">CO-LEADER</span><span style="font-size: 22px; font-weight: 500; letter-spacing: -.02em">AWS Poznan &amp; Poland Community</span><span style="font-size: 14px; line-height: 1.5; color: #4E4A44">Cloud meetups, plus AWS Community Day - a full-day conference for the Polish AWS community.</span></div>
+<div class="dark" style="flex: 1 1 300px; padding: 24px; display: flex; flex-direction: column; gap: 8px"><span class="m" style="color: #BDB6AA">TALK | SYSOPS/DEVOPS POLSKA #659 | 51 MIN</span><span style="font-size: 22px; font-weight: 500; letter-spacing: -.02em; line-height: 1.15">DataOps and costs: operational data challenges</span><span style="font-size: 14px; line-height: 1.5; color: #CFC8BC">Where money escapes in AWS data systems - what the consulting engagement looks like, for free.</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<sc-for list="{{stack}}" as="g" hint-placeholder-count="3">
+<div class="card" style="flex: 1 1 300px; padding: 20px 24px; display: flex; flex-direction: column; gap: 12px; background: #FBF6EE">
+<span style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-size: 18px; font-weight: 500">{{g.label}}</span><span class="m">06 tools</span></span>
+<span style="display: flex; flex-wrap: wrap; gap: 6px"><sc-for list="{{g.tools}}" as="t" hint-placeholder-count="6"><span class="chip" style="background: #FFFFFF">{{t}}</span></sc-for></span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section id="faq" class="wrap" style="width: 100%; display: flex; flex-wrap: wrap; gap: 12px 40px">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<span class="m">(07)</span>
+<h2 class="h2">Before you book.</h2>
+<p style="margin: 0; max-width: 30ch; font-size: 16px; line-height: 1.5; font-weight: 500; color: #4E4A44">The questions I hear most often before the first call.</p>
+</div>
+<div style="flex: 1.6 1 520px; min-width: 0; display: flex; flex-direction: column">
+<sc-for list="{{faq}}" as="q" hint-placeholder-count="6">
+<details open="{{q.open}}" style="border-top: 1px solid #CFC5B3; padding: 20px 4px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 44px; font-size: 21px; font-weight: 500; letter-spacing: -.02em">{{q.q}}<span aria-hidden="true" class="pm">+</span></summary>
+<p style="margin: 10px 0 0; max-width: 64ch; font-size: 16px; line-height: 1.6; color: #4E4A44">{{q.a}}</p>
+</details>
+</sc-for>
+</div>
+</section>
+
+<section id="contact" class="wrap" style="width: 100%">
+<div class="dark" style="padding: 48px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 32px 48px">
+<div style="flex: 1.2 1 440px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 20px">
+<span class="m" style="color: #BDB6AA">(08)</span>
+<h2 style="margin: 0; font-weight: 500; font-size: clamp(56px, 8vw, 120px); line-height: .9; letter-spacing: -.055em">Let’s talk.</h2>
+<p style="margin: 0; max-width: 46ch; font-size: 18px; line-height: 1.55; color: #CFC8BC">45 minutes, free, no slides. Bring your idea or challenge - an app for your business, a slow pipeline, a scary AWS bill, a team to train - and leave with a written next step, whether or not you hire me.</p>
+<a href="#contact" class="btn inv" style="min-height: 56px; padding: 0 28px; font-size: 17px">Book a free 45-min intro ↗</a>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #CFC8BC">Not ready for a call? <a href="#contact" style="color: #FBF6EE; border-bottom: 1.5px solid #7FC7A0">Send me the problem in 2 minutes →</a><br>I reply to every one within two working days.</p>
+</div>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<sc-for list="{{contacts}}" as="c" hint-placeholder-count="4"><a href="#contact" style="display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 64px; padding: 0 20px; border: 1px solid #3A3A3A; border-radius: 14px"><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 17px; font-weight: 500">{{c.t}}</span><span style="font-size: 13px; color: #BDB6AA">{{c.s}}</span></span><span aria-hidden="true">↗</span></a></sc-for>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding-top: 20px; border-top: 1px solid #2E2E2E; font-size: 13px; color: #BDB6AA"><span>© 2026 Adam Zuzo | Poznan / Warsaw, Poland</span><span>Data engineer, cloud cost-cutter, and the person who actually builds it.</span></div>
+</div>
+</section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":7000}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+logos: ['Fandom', 'Fanatical', 'Onwelo', 'GE HealthCare', 'Claude Community Poznan', 'AWS Poznan & Poland Community', 'AWS Community Day', 'SysOps/DevOps Polska'],
+facts: [
+{ v: '~1.5 TB/day', l: 'raw ad logs in production at Fandom' },
+{ v: 'Paying client', l: 'MovePhysiQ - built solo, end to end' },
+{ v: '2x AWS certified', l: 'Solutions Architect + Data Analytics Specialty' },
+{ v: '2 communities', l: 'co-led: Claude Community Poznan, AWS Poznan & Poland' }
+],
+offers: [
+{ num: '01', tag: 'Small businesses & solo founders', title: 'Apps & automations that grow your business', pitch: 'You run the business, I build the software it runs on - from a client portal to a personalized app.', points: ['AI-powered apps, assistants and automations', 'Web apps and client panels, installable on the phone', 'Backend, data and booking flows that just work'], ends: 'When the thing works and you can run it without me.' },
+{ num: '02', tag: 'Companies & data teams', title: 'Senior data engineering, without the headcount', pitch: 'Senior help on the data behind your revenue - architecture, audits and hands-on delivery.', points: ['Monetization data: ads performance & revenue analytics', 'Cloud cost optimization across storage and compute', 'AI improvements: agents, knowledge bases, Claude rollouts'], ends: 'Every engagement has an end date in writing before it starts.' },
+{ num: '03', tag: 'Teams & individuals', title: 'Your team ships AI, not demos', pitch: 'I teach what I ship - real production experience, on your stack and your data.', points: ['AWS + Claude workshops for engineering teams', '1:1 mentoring for data engineers', 'Career, architecture and certification prep'], ends: 'Mentoring blocks end on a set date. You renew only if you want to.' }
+],
+flow: [{ n: '01', t: 'GAM ads data' }, { n: '02', t: 'Google Cloud Ads Data' }, { n: '03', t: 'Raw data storage' }, { n: '04', t: 'Big data processing' }, { n: '05', t: 'Data lakehouse' }, { n: '06', t: 'Analytics & revenue models' }],
+small: [
+{ cat: 'AI platform | Internal tooling', who: 'Enterprises & consulting', title: 'Claude Plugins Marketplace @ Fandom', body: 'A company-wide marketplace of Claude Code plugins - skills, hooks and MCP servers that any team installs in one command.' },
+{ cat: 'AI | Knowledge - in progress', who: 'Enterprises & consulting', title: 'AI Knowledge Base @ Fandom', body: 'An LLM knowledge base and semantic layer over company data, so agents and people get the same trusted answers.' },
+{ cat: 'Earlier | Onwelo', who: 'Enterprises & consulting', title: 'Teradata → Redshift migration', body: 'Moved a client warehouse to Redshift with tuned distribution and sort keys, plus Python data-quality tooling to validate every table.' },
+{ cat: 'Earlier | Onwelo', who: 'Enterprises & consulting', title: 'Automated serverless data warehouse', body: 'Step Functions and Lambda orchestration with error-catching strategies and a lock that prevents concurrent ETL runs.' }
+],
+steps: [
+{ n: '01', t: 'Free 45-minute call', d: 'You describe the problem. I tell you where I would start - or that I am not the right person for it.' },
+{ n: '02', t: 'Written scope', d: 'What gets done, what I need from you, what is not included and when it ends - in writing, before anything starts.' },
+{ n: '03', t: 'Work you can see', d: 'A working version every two weeks, a findings document, or a workshop on your own stack - depending on the offer.' },
+{ n: '04', t: 'Handover', d: 'The code, the accounts, the documents and the recordings are yours. No lock-in, no retainer required.' }
+],
+stack: [
+{ label: 'Data', tools: ['Snowflake', 'dbt', 'Iceberg', 'AWS', 'Spark', 'Airflow'] },
+{ label: 'AI', tools: ['Claude', 'MCP', 'Agents', 'RAG', 'Knowledge bases', 'DataHub'] },
+{ label: 'System design', tools: ['AWS', 'Docker', 'Supabase', 'Vercel', 'Terraform', 'CI/CD'] }
+],
+faq: [
+{ open: true, q: 'How much does it cost?', a: 'I do not publish a price list, because the scope decides the cost. The free call is where we scope it. After that you get a written proposal - what gets done, what it needs from you and when it ends - and you decide with that in hand.' },
+{ open: false, q: 'What happens on the free 45-minute call?', a: 'No slides. You bring the idea or the challenge and you leave with a written next step, whether or not you hire me.' },
+{ open: false, q: 'Will I depend on you afterwards?', a: 'No. An app is handed over with the code, the accounts and a walkthrough. Consulting ends with a written plan your own team can execute. Training materials and recordings stay with you.' },
+{ open: false, q: 'Do you take every project?', a: 'No. I take a small number of engagements at a time. If I cannot give you the time, or if software is not the answer, I will say so on the call.' },
+{ open: false, q: 'Where are you based, and in which language do we talk?', a: 'Poznan and Warsaw, remote-friendly. The intro call can be in Polish or in English.' },
+{ open: false, q: 'I am not ready for a call. Is there another way?', a: 'Yes. Send me the problem through the short form - it takes about two minutes, and I reply to every one within two working days.' }
+],
+contacts: [
+{ t: 'LinkedIn', s: 'Consulting enquiries and company projects' },
+{ t: 'Instagram', s: 'Small-business projects and 1:1 mentoring' },
+{ t: 'GitHub', s: '@azuzo99 - code and open-source work' },
+{ t: 'zuzoadam@gmail.com', s: 'Direct email - click to copy' }
+]
+};
+}
+}
+</script>
+</body>
+</html>
