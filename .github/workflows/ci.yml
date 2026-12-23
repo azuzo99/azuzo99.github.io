@@ -1,0 +1,32 @@
+name: CI
+
+# Build check for pull requests. The deploy workflow only runs on main, so without this a
+# pull request is never type-checked or built before it is merged and published.
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      # The built site, downloadable from the run page: unzip and `npx serve` it to preview
+      # a pull request without merging.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+          retention-days: 14
