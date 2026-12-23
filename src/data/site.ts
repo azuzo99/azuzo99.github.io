@@ -80,6 +80,22 @@ export const social: SocialLink[] = [
  */
 export const analytics = { umamiWebsiteId: '4f4b9281-5565-4ba1-b4f9-a983fd68701a' } as const;
 
+/**
+ * ElevenLabs voice agent (beta) that answers questions about the portfolio, in English or Polish.
+ * Prompt, voice, languages and limits live in the ElevenLabs dashboard, not here.
+ * Nothing loads from ElevenLabs until the visitor clicks. Empty agentId = no launcher.
+ */
+const agentId = 'agent_2601maht1m72epk83dwq5x15x51z';
+export const voiceAgent = {
+  agentId,
+  /** stand-alone page: used without JS and when the widget cannot load */
+  href: `https://elevenlabs.io/app/talk-to?agent_id=${agentId}`,
+  label: 'Talk to my AI',
+  badge: 'beta',
+  langs: 'EN / PL',
+  loading: 'Loading…',
+} as const;
+
 /** Shared UI strings. */
 export const ui = {
   railLabel: 'Page progress', // aside aria-label (v4:L39)

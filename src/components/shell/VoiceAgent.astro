@@ -1,0 +1,31 @@
+---
+// Voice agent launcher (beta). A plain link to the stand-alone page; the script upgrades it to the
+// in-page widget on click, so nothing from ElevenLabs loads before that (same idea as the video facade).
+import { voiceAgent } from '../../data/site';
+---
+{voiceAgent.agentId && (
+  <aside class="va" aria-label="AI assistant">
+    <a class="va-btn" href={voiceAgent.href} target="_blank" rel="noreferrer" data-test="voice-agent" data-agent-id={voiceAgent.agentId} data-loading={voiceAgent.loading} data-umami-event="voice-agent-open">
+      <span class="va-dot" aria-hidden="true"></span>
+      <span data-label>{voiceAgent.label}</span>
+      <span class="va-badge">{voiceAgent.badge}</span>
+      <span class="va-langs">{voiceAgent.langs}</span>
+    </a>
+  </aside>
+)}
+
+<script>
+  import '../../scripts/voice-agent';
+</script>
+
+<style>
+  .va { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 45; }
+  .va-btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; box-sizing: border-box; padding: 0 18px 0 14px; border-radius: 999px; background: var(--ink); color: var(--bg); border: 1px solid var(--d-3a); font-size: 15px; font-weight: 500; white-space: nowrap; box-shadow: var(--shadow-menu); }
+  .va-btn:hover { background: var(--d-33); color: var(--bg); }
+  .va-btn[aria-busy='true'] { cursor: progress; }
+  .va-dot { width: 18px; height: 18px; border-radius: 50%; background: linear-gradient(135deg, var(--green), var(--green-deep)); }
+  .va-badge { font-family: var(--font-mono); font-size: 11px; padding: 2px 7px; border-radius: 999px; background: var(--green); color: var(--ink); }
+  .va-langs { font-family: var(--font-mono); font-size: 11px; color: var(--text-on-dark); }
+  @media (max-width: 599px) { .va-langs { display: none; } }
+  @media print { .va { display: none; } }
+</style>
