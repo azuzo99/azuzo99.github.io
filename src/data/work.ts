@@ -8,7 +8,7 @@ export const workSection = {
   num: '(03)',
   heading: 'Selected work.',
   lead:
-    'Six systems, from a one-person practice to ~50 TB a day. The FOR chip on each one tells you which of the three offers it belongs to.',
+    'Six systems, from a one-person practice to ~1.5 TB a day. The FOR chip on each one tells you which of the three offers it belongs to.',
   /** phone (<600) tap-to-expand labels; icons in ui.toggleIcon (v4:L1098, L1163) */
   toggle: { show: 'Show details', hide: 'Hide details' },
 } as const;
@@ -56,9 +56,9 @@ export const fandom = {
   /** phone collapsed line (`wkS.fd`) */
   short: 'The ads & revenue data monetization teams run on.',
   body:
-    'Ads performance and revenue data at ~50 TB a day, turned into self-serve analytics the monetization teams run on: which ads earned what, where, and when. Brand-safety data feeds dynamic ads, and monitoring keeps the reporting stack healthy.',
+    'Ads performance and revenue data at ~1.5 TB a day, turned into self-serve analytics the monetization teams run on: which ads earned what, where, and when. Brand-safety data feeds dynamic ads, and monitoring keeps the reporting stack healthy.',
   metrics: [
-    { value: '~50 TB/day', label: 'ads & revenue data in production' },
+    { value: '~1.5 TB/day', label: 'ads & revenue data in production' },
     { value: 'Self-serve', label: 'revenue & ads analytics for monetization teams' },
     { value: 'Brand safety', label: 'data feeding dynamic ads' },
   ],
@@ -111,7 +111,7 @@ export const archCaptions: string[] = [
   'Ad data lands every hour from Google Ad Manager.',
   'Hourly logs are exported to Google Cloud.',
   'Files are copied to S3 - the pipeline waits until all 24 hours are in.',
-  'All 24 in: Airflow triggers Spark on EMR - ~50 TB a day, in parallel.',
+  'All 24 in: Airflow triggers Spark on EMR - ~1.5 TB a day, in parallel.',
   'Iceberg commits a new table version. Late fixes rewrite only what changed.',
   'Fresh data served to SQL analytics and revenue models in Snowflake + dbt.',
 ];

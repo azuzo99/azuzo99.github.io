@@ -11,7 +11,7 @@ export const hero = {
   pills: ['AI apps', 'Automations', 'Ads & revenue data', 'Cloud costs', 'Training'],
   /** v4:L109, L146 */
   intro:
-    'I build the data and AI systems revenue runs on - ~50 TB a day in production. Apps and automations for small businesses, consulting for data teams, AWS and Claude training. Same engineering, scoped to fit.',
+    'I build the data and AI systems revenue runs on - ~1.5 TB a day in production. Apps and automations for small businesses, consulting for data teams, AWS and Claude training. Same engineering, scoped to fit.',
   /** image-slot `hero-headshot` (v4:L102, L122); v4 has no alt - added for a11y */
   photo: headshot,
   photoAlt: 'Adam Zuzo',
