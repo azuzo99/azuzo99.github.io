@@ -17,6 +17,7 @@ import mono500 from '@fontsource/geist-mono/files/geist-mono-latin-500-normal.wo
 // Preload every used latin face: a late swap reflows text above deep-linked sections (CLS).
 const fonts = [sans400, sans500, sans600, mono400, mono500];
 
+import VoiceAgent from '../components/shell/VoiceAgent.astro';
 import { analytics } from '../data/site';
 import { offers } from '../data/offers';
 import { talk } from '../data/community';
@@ -161,6 +162,7 @@ const video = {
     <div style="min-height: 100vh; position: relative;">
       <slot />
     </div>
+    <VoiceAgent />
     <script is:inline>
       // Initial sticky-pause `top` before first paint (v4:L873-888 formula). shell.ts keeps it updated.
       (function () {

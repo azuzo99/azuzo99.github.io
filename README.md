@@ -2,7 +2,7 @@
 
 Personal site of Adam Zuzo - Data & AI Engineer. Live at **https://azuzo99.github.io**.
 
-Static [Astro](https://astro.build) site, rebuilt 1:1 from the approved design (`Adam Zuzo Profile v4`). Plain CSS, small vanilla-TS islands, self-hosted fonts, no runtime third-party requests.
+Static [Astro](https://astro.build) site, rebuilt 1:1 from the approved design (`Adam Zuzo Profile v4`). Plain CSS, small vanilla-TS islands, self-hosted fonts. The only third-party request on load is analytics; the talk video and the voice agent load on click.
 
 ## Edit content
 
@@ -10,7 +10,7 @@ All copy and data live in `src/data/*.ts` - change text there, not in components
 
 | File | Section |
 |---|---|
-| `site.ts` | links, chapters, nav |
+| `site.ts` | links, chapters, nav, voice agent id and label |
 | `hero.ts` | hero pills, intro, tech groups |
 | `offers.ts` | the three offers (`#services`) |
 | `about.ts` | about, stats, certifications |
