@@ -46,7 +46,7 @@ export const stackGroups: StackGroup[] = [
       { ...I.dbt, id: 'data-dbt', sub: 'Modelling', where: 'Warehouse modelling for ads & revenue' },
       { ...I.iceberg, id: 'data-iceberg', sub: 'Lakehouse tables', where: 'PB-scale lakehouse with versioned tables' },
       { ...I.aws, id: 'data-aws', sub: 'EMR | Glue | Batch | Redshift | Lambda', where: AWS_WHERE },
-      { ...I.spark, id: 'data-spark', sub: 'Distributed compute', where: '~50 TB/day of ads data processed on EMR' },
+      { ...I.spark, id: 'data-spark', sub: 'Distributed compute', where: '~1.5 TB/day of ads data processed on EMR' },
       { ...I.airflow, id: 'data-airflow', sub: 'Orchestration', where: 'Orchestrates multiple data pipelines - from hourly ads ingestion to daily revenue models' },
     ],
   },
