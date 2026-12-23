@@ -16,11 +16,11 @@ export const about = {
   /** label is notPhone only (v4:L274) */
   inShortLabel: 'IN SHORT',
   inShort:
-    'I work on the data that tells a business where its money comes from - then make it faster, cheaper and AI-ready. At Fandom that is ~1.5 TB a day. For a small business it is one app that replaces a spreadsheet. Same engineering, different size.',
+    'I work on the data that tells a business where its money comes from - then make it faster, cheaper and AI-ready. At Fandom that is ~1.5 TB of raw logs a day. For a small business it is one app that replaces a spreadsheet. Same engineering, different size.',
 
   /** `value<span>unit</span>`; unit keeps its leading space (v4:L281, L285) */
   stats: [
-    { value: '~1.5 TB', unit: ' /day', label: 'of data processed' },
+    { value: '~1.5 TB', unit: ' /day', label: 'of raw logs processed' },
     { value: '18', unit: ' people', label: 'in the academy teams I led' },
   ],
 

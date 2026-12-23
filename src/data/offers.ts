@@ -141,7 +141,7 @@ export const offers: Offer[] = [
       a: 'I take a small number of engagements at a time, and the hours and the end date are agreed in writing before we start. If I cannot give you the time, I will say so on the call.',
     },
     proof:
-      '~1.5 TB of ads data a day in production at Fandom, turned into self-serve revenue and ads-performance analytics the monetization teams run on | brand-safety data feeding dynamic ads | enterprise Teradata → Redshift migration validated table by table at Onwelo.',
+      '~1.5 TB of raw ad logs a day in production at Fandom, turned into self-serve revenue and ads-performance analytics the monetization teams run on | brand-safety data feeding dynamic ads | enterprise Teradata → Redshift migration validated table by table at Onwelo.',
     channels: [
       { ...CH.cal, primary: true },
       { ...CH.li, primary: false },
