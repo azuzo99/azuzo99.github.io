@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Landing page usługi - Adam Zuzo</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FBF6EE;color:#111111;font-family:'Schibsted Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}a:hover{color:inherit;opacity:.82}
+.m{font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:.04em;color:#5C5850}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+.h2{margin:0;font-weight:500;font-size:clamp(38px,5vw,72px);line-height:.96;letter-spacing:-.05em}
+.card{background:#F1EADF;border:1px solid #E4DACA;border-radius:16px;box-sizing:border-box}
+.dark{background:#111111;color:#FBF6EE;border-radius:16px;box-sizing:border-box}
+.for{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:500;padding:5px 14px 5px 5px;border-radius:999px;background:#7FC7A0;color:#111111}
+.for b{font-family:'Geist Mono',monospace;font-size:12px;font-weight:400;letter-spacing:.06em;padding:4px 8px;border-radius:999px;background:#111111;color:#7FC7A0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;background:#111111;color:#FBF6EE;font-weight:500;font-size:16px;box-sizing:border-box}
+.btn.inv{background:#FBF6EE;color:#111111}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+.pm{display:inline-block;font-size:24px;color:#5C5850}details[open] .pm{transform:rotate(45deg)}
+</style>
+</helmet>
+<div style="width: 100%; padding: 14px 0 40px; display: flex; flex-direction: column; gap: 88px">
+
+<div style="display: flex; flex-direction: column; gap: 40px">
+<header class="wrap" style="width: 100%">
+<nav aria-label="Główna" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 8px 8px 20px; border: 1px solid #E4DACA; border-radius: 999px; background: #F5EEE2">
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px">
+<span style="width: 32px; height: 32px; border-radius: 10px; background: #111111; color: #FBF6EE; display: grid; place-items: center; font-size: 12px; font-weight: 600">AZ</span>
+<span style="display: flex; flex-direction: column; gap: 2px; line-height: 1.05"><span style="font-weight: 600; font-size: 16px">Adam Zuzo</span><span style="font-size: 11px; color: #5C5850">Konsultant Data &amp; AI</span></span>
+</a>
+<div style="display: flex; flex-wrap: wrap; gap: 2px; padding: 3px; border-radius: 999px; border: 1px solid #E4DACA; background: #FBF6EE; font-size: 14px">
+<a href="#what" style="padding: 8px 14px; border-radius: 999px; color: #4E4A44">Co dostajesz</a>
+<a href="#proof" style="padding: 8px 14px; border-radius: 999px; color: #4E4A44">Dowody</a>
+<a href="#process" style="padding: 8px 14px; border-radius: 999px; color: #4E4A44">Proces</a>
+<a href="#faq" style="padding: 8px 14px; border-radius: 999px; color: #4E4A44">FAQ</a>
+</div>
+<div style="display: flex; align-items: center; gap: 6px">
+<a href="#top" aria-label="English version" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #E4DACA; background: #FBF6EE; display: grid; place-items: center; font-family: 'Geist Mono', monospace; font-size: 12px">EN</a>
+<a href="#contact" class="btn" style="min-height: 44px; padding: 0 18px 0 12px; font-size: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #7FC7A0"></span>Umów się</a>
+</div>
+</nav>
+</header>
+
+<section id="top" class="wrap" style="width: 100%; display: flex; flex-direction: column; gap: 28px">
+<a href="Main.dc.html" class="m" style="align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center">← Wszystkie usługi</a>
+<div style="display: flex; flex-wrap: wrap; align-items: stretch; gap: 32px 40px">
+<div style="flex: 1.35 1 520px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 24px">
+<span class="for"><b>DLA</b>{{s.tag}}</span>
+<h1 style="margin: 0; font-weight: 500; font-size: clamp(40px, 5.4vw, 78px); line-height: .98; letter-spacing: -.045em; text-wrap: balance">{{s.title}}</h1>
+<p style="margin: 0; max-width: 52ch; font-size: 20px; line-height: 1.45; color: #4E4A44">{{s.pitch}} <strong style="color: #111111; font-weight: 600">{{s.value}}</strong></p>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding-top: 4px">
+<a href="#contact" class="btn" style="min-height: 56px; padding: 0 28px; font-size: 17px">Umów darmową rozmowę (45 min) <span aria-hidden="true">↗</span></a>
+<a href="#contact" style="font-size: 15px; font-weight: 500; border-bottom: 1.5px solid #CFC5B3; padding-bottom: 2px">Nie chcesz jeszcze rozmawiać? Opisz mi problem w 2 minuty →</a>
+</div>
+</div>
+<aside class="dark" style="flex: 1 1 340px; min-width: 0; padding: 30px; display: flex; flex-direction: column; gap: 16px">
+<span class="m" style="color: #BDB6AA; letter-spacing: .06em">DOWÓD</span>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{s.proof}}" as="p" hint-placeholder-count="3"><p style="margin: 0; padding: 14px 0; border-top: 1px solid #2E2E2E; font-size: 16px; line-height: 1.5">{{p}}</p></sc-for>
+</div>
+<p style="margin: auto 0 0; padding-top: 16px; border-top: 1px solid #2E2E2E; font-size: 16px; line-height: 1.45; font-weight: 600"><span class="m" style="color: #BDB6AA; display: block; margin-bottom: 6px; font-weight: 400">JAK TO SIĘ KOŃCZY</span>{{s.ends}}</p>
+</aside>
+</div>
+</section>
+</div>
+
+<section id="what" class="wrap" style="width: 100%; display: flex; flex-wrap: wrap; gap: 12px">
+<div class="card" style="flex: 1 1 380px; min-width: 0; padding: 32px; display: flex; flex-direction: column; gap: 18px">
+<span class="m" style="letter-spacing: .06em">(01) BRZMI ZNAJOMO?</span>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{s.pains}}" as="p" hint-placeholder-count="4"><p style="margin: 0; padding: 16px 0; border-top: 1px solid #CFC5B3; font-size: 19px; line-height: 1.4; font-weight: 500; letter-spacing: -.01em">{{p}}</p></sc-for>
+</div>
+</div>
+<div class="dark" style="flex: 1.25 1 440px; min-width: 0; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<h2 class="h2">Co dostajesz.</h2>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{s.points}}" as="p" hint-placeholder-count="3"><div style="display: flex; align-items: baseline; gap: 14px; padding: 16px 0; border-top: 1px solid #2E2E2E; font-size: 18px; line-height: 1.4"><span class="m" style="color: #7FC7A0">{{p.n}}</span><span>{{p.t}}</span></div></sc-for>
+</div>
+<a href="#contact" class="btn inv" style="margin-top: auto; align-self: flex-start">Umów darmową rozmowę (45 min) <span aria-hidden="true">↗</span></a>
+</div>
+</section>
+
+<section id="proof" class="wrap" style="width: 100%; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 10px; padding-bottom: 16px"><span class="m">(02)</span><h2 class="h2">{{s.proofHeading}}</h2></div>
+<article class="card" style="border: 1.5px solid #111111; display: flex; flex-wrap: wrap; overflow: hidden">
+<sc-if value="{{s.shot}}" hint-placeholder-val="{{ true }}">
+<div style="flex: 1 1 400px; min-width: 0; background: #222222; padding: 14px; box-sizing: border-box"><img src="/_blob/f931fe74ac26d65d1757370e1fa7dae3" alt="Zrzut ekranu aplikacji MovePhysiQ" style="display: block; width: 100%; height: 440px; object-fit: contain; border-radius: 10px; background: #111111"></div>
+</sc-if>
+<div style="flex: 1.2 1 420px; min-width: 0; padding: 34px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<span class="m">{{s.caseLabel}}</span>
+<h3 style="margin: 0; font-weight: 500; font-size: 44px; line-height: 1; letter-spacing: -.045em; max-width: 20ch">{{s.caseTitle}}</h3>
+<p style="margin: 0; max-width: 70ch; font-size: 16px; line-height: 1.6; color: #4E4A44">{{s.caseBody}}</p>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{s.caseFacts}}" as="f" hint-placeholder-count="4"><div style="display: flex; align-items: baseline; gap: 14px; padding: 11px 0; border-top: 1px solid #CFC5B3; font-size: 15px; line-height: 1.5"><span class="m">{{f.n}}</span><span>{{f.t}}</span></div></sc-for>
+</div>
+</div>
+</article>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<sc-for list="{{s.cases}}" as="c" hint-placeholder-count="2">
+<article class="card" style="flex: 1 1 400px; min-width: 0; padding: 26px; display: flex; flex-direction: column; gap: 10px">
+<span class="m">{{c.cat}}</span>
+<h4 style="margin: 0; font-size: 24px; font-weight: 500; line-height: 1.12; letter-spacing: -.03em">{{c.title}}</h4>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4E4A44">{{c.body}}</p>
+</article>
+</sc-for>
+</div>
+<a href="Main.dc.html" style="align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center; font-size: 15px; font-weight: 500; border-bottom: 1.5px solid #CFC5B3">Zobacz wszystkie realizacje →</a>
+</section>
+
+<section id="process" class="wrap" style="width: 100%; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 10px"><span class="m">(03)</span><h2 class="h2">Jak to działa.</h2></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<sc-for list="{{s.steps}}" as="st" hint-placeholder-count="4">
+<div class="card" style="flex: 1 1 250px; min-width: 0; padding: 26px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 40px; font-weight: 500; letter-spacing: -.04em; line-height: 1; color: #2F7A55">{{st.n}}</span>
+<p style="margin: 0; font-size: 16px; line-height: 1.55">{{st.t}}</p>
+</div>
+</sc-for>
+</div>
+<div class="dark" style="padding: 24px 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
+<p style="flex: 1 1 420px; margin: 0; font-size: 18px; font-weight: 500; line-height: 1.4"><span class="m" style="color: #BDB6AA; margin-right: 12px">JAK TO SIĘ KOŃCZY</span>{{s.ends}}</p>
+<a href="#contact" class="btn inv">Zacznij od kroku 01 <span aria-hidden="true">→</span></a>
+</div>
+</section>
+
+<section id="faq" class="wrap" style="width: 100%; display: flex; flex-wrap: wrap; gap: 12px 40px">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 14px"><span class="m">(04)</span><h2 class="h2">Zanim się umówisz.</h2></div>
+<div style="flex: 1.6 1 520px; min-width: 0; display: flex; flex-direction: column">
+<sc-for list="{{s.faq}}" as="q" hint-placeholder-count="5">
+<details open="{{q.open}}" style="border-top: 1px solid #CFC5B3; padding: 20px 4px">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 44px; font-size: 21px; font-weight: 500; letter-spacing: -.02em">{{q.q}}<span aria-hidden="true" class="pm">+</span></summary>
+<p style="margin: 10px 0 0; max-width: 64ch; font-size: 16px; line-height: 1.6; color: #4E4A44">{{q.a}}</p>
+</details>
+</sc-for>
+</div>
+</section>
+
+<section class="wrap" style="width: 100%; display: flex; flex-direction: column; gap: 14px">
+<span class="m" style="letter-spacing: .06em">INNE SPOSOBY WSPÓŁPRACY</span>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<sc-for list="{{others}}" as="o" hint-placeholder-count="2">
+<a href="Service.dc.html" class="card" style="flex: 1 1 400px; min-width: 0; padding: 26px; display: flex; align-items: center; justify-content: space-between; gap: 20px">
+<span style="display: flex; flex-direction: column; gap: 6px"><span class="m">DLA {{o.who}}</span><span style="font-size: 26px; font-weight: 500; letter-spacing: -.03em; line-height: 1.1">{{o.name}}</span><span style="font-size: 15px; color: #4E4A44">{{o.line}}</span></span>
+<span aria-hidden="true" style="flex: none; width: 48px; height: 48px; border-radius: 50%; background: #111111; color: #FBF6EE; display: grid; place-items: center; font-size: 20px">→</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<section id="contact" class="wrap" style="width: 100%">
+<div class="dark" style="padding: 48px; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px 48px">
+<div style="flex: 1.2 1 440px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 20px">
+<span class="m" style="color: #BDB6AA">(05)</span>
+<h2 style="margin: 0; font-weight: 500; font-size: clamp(52px, 7.4vw, 112px); line-height: .9; letter-spacing: -.055em">Pogadajmy.</h2>
+<p style="margin: 0; max-width: 46ch; font-size: 18px; line-height: 1.55; color: #CFC8BC">45 minut, za darmo, bez slajdów. Przynieś pomysł albo problem, a wyjdziesz z konkretnym następnym krokiem na piśmie - niezależnie od tego, czy mnie zatrudnisz.</p>
+</div>
+<div style="flex: 0 1 380px; display: flex; flex-direction: column; align-items: flex-start; gap: 14px">
+<a href="#contact" class="btn inv" style="min-height: 56px; padding: 0 28px; font-size: 17px">Umów darmową rozmowę (45 min) ↗</a>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #CFC8BC"><a href="#contact" style="color: #FBF6EE; border-bottom: 1.5px solid #7FC7A0">Opisz mi problem w 2 minuty →</a><br>Odpowiadam na każde zgłoszenie w ciągu dwóch dni roboczych.</p>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding-top: 20px; border-top: 1px solid #2E2E2E; font-size: 13px; color: #BDB6AA"><span>© 2026 Adam Zuzo | Poznań / Warszawa, Polska</span><span>LinkedIn | Instagram | GitHub | zuzoadam@gmail.com</span></div>
+</div>
+</section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"service":{"editor":"enum","options":["apps","consulting","training"],"default":"apps"},"$preview":{"width":1440,"height":4300}}'>
+class Component extends DCLogic {
+renderVals() {
+const num = (list) => list.map((t, i) => ({ n: '0' + (i + 1), t: t }));
+const faq = (list) => list.map((x, i) => ({ q: x[0], a: x[1], open: i === 0 }));
+const all = {
+apps: {
+name: 'Aplikacje i automatyzacje', who: 'małych i jednoosobowych firm', line: 'Jedna aplikacja zamiast arkuszy.',
+tag: 'Małych i jednoosobowych firm',
+title: 'Aplikacje i automatyzacje szyte na miarę, które rozwijają Twoją firmę',
+pitch: 'Ty prowadzisz firmę, ja buduję oprogramowanie, na którym ona działa - od panelu klienta po aplikację szytą na miarę -',
+value: 'oszczędzając Twój czas i pozwalając Ci rosnąć.',
+proof: ['MovePhysiQ - gabinet fizjoterapii, płacący klient.', 'Plany pacjentów, rezerwacje i postępy w jednej aplikacji zamiast w arkuszach.', 'Zbudowane samodzielnie, od początku do końca, z testami E2E.'],
+ends: 'Współpraca kończy się, gdy rozwiązanie działa, a Ty potrafisz korzystać z niego beze mnie.',
+pains: ['Dane klientów żyją w arkuszach, notatkach i wątkach wiadomości.', 'Rezerwacje, przypomnienia i follow-upy zależą od tego, czy o nich pamiętasz.', 'Płacisz za kilka narzędzi, które ze sobą nie rozmawiają.', 'Gotowa aplikacja prawie pasuje - a brakujący kawałek to cały Twój proces.'],
+points: ['Aplikacje, asystenci i automatyzacje oparte na AI', 'Aplikacje webowe i panele klienta, instalowane na telefonie', 'Backend, dane i rezerwacje, które po prostu działają'],
+proofHeading: 'Zbudowane dla płacącego klienta.',
+shot: true, caseLabel: 'PŁACĄCY KLIENT | APLIKACJA AI | HEALTHTECH', caseTitle: 'MovePhysiQ',
+caseBody: 'Platforma pacjenta dla gabinetu fizjoterapii. Jeden spokojny system zastępuje pacjentowi arkusze, a terapeucie daje jedno miejsce do prowadzenia całej współpracy.',
+caseFacts: ['Plany treningowe importowane prosto z Excela / Google Sheets terapeuty', 'Mapa postępów, baza wiedzy, prowadzony onboarding', 'Osobne panele terapeuty i pacjenta z dostępem opartym na rolach', 'Instalacja na telefonie (PWA), rezerwacje przez Calendly, testy E2E'],
+cases: [],
+steps: ['Darmowa rozmowa, 45 min - ustalamy, na czym polega problem, i mówię wprost, czy oprogramowanie w ogóle jest rozwiązaniem.', 'Oferta ze stałym zakresem w 3 dni robocze: co powstanie, czego potrzebuję od Ciebie i czego zakres nie obejmuje.', 'Budowa w 2-tygodniowych etapach. Działającą wersję widzisz co dwa tygodnie, a nie dopiero na końcu.', 'Przekazanie: kod, konta i 30-minutowe omówienie są Twoje. Bez uzależnienia od dostawcy, bez obowiązkowego abonamentu.'],
+faq: [['Czy moja firma nie jest na to za mała?', 'Nie. Większość tego, co buduję dla małych firm, to jedna aplikacja, jedna automatyzacja albo jeden proces rezerwacji - kilka tygodni, a nie kilka kwartałów.'], ['Ile to kosztuje?', 'Nie publikuję cennika, bo o koszcie decyduje zakres. Po darmowej rozmowie w ciągu 3 dni roboczych dostajesz ofertę ze stałym zakresem. Decydujesz, mając ją przed sobą.'], ['Kto jest właścicielem aplikacji?', 'Ty. Przy przekazaniu dostajesz kod, konta i 30-minutowe omówienie. Bez uzależnienia od dostawcy, bez obowiązkowego abonamentu.'], ['Ile to trwa?', 'Zwykle kilka tygodni, a nie kilka kwartałów. Działającą wersję widzisz co dwa tygodnie.'], ['A jeśli oprogramowanie nie jest rozwiązaniem?', 'To powiem Ci to na darmowej rozmowie. Najpierw ustalamy, na czym polega problem, dopiero potem cokolwiek budujemy.']]
+},
+consulting: {
+name: 'Konsulting', who: 'firm i zespołów danych', line: 'Seniorskie wsparcie w danych, z datą końca.',
+tag: 'Firm i zespołów danych',
+title: 'Seniorska inżynieria danych bez zwiększania etatów',
+pitch: 'Seniorskie wsparcie przy danych, które stoją za Twoimi przychodami - architektura, audyty i praca hands-on,',
+value: 'które obniżają koszty i zmniejszają dług techniczny.',
+proof: ['~1,5 TB surowych logów reklamowych dziennie na produkcji w Fandomie, zamienianych w samoobsługową analitykę przychodów i reklam.', 'Dane brand safety zasilające reklamy dynamiczne.', 'Migracja Teradata → Redshift w Onwelo, zweryfikowana tabela po tabeli.'],
+ends: 'Każda współpraca ma datę końca zapisaną, zanim się zacznie.',
+pains: ['Rachunek za chmurę rośnie i nikt nie umie wskazać, który workload za to odpowiada.', 'Liczby o przychodach i reklamach różnią się w zależności od tego, kogo zapytasz.', 'Migracja albo przebudowa platformy utknęła w połowie.', 'Zespół chce agentów i baz wiedzy, ale dane nie są na to gotowe.'],
+points: ['Dane o monetyzacji: skuteczność reklam i analityka przychodów', 'Optymalizacja kosztów chmury: storage i compute', 'Wdrożenia AI: agenci, bazy wiedzy, rollout Claude'],
+proofHeading: 'Sprawdzone na produkcji.',
+shot: false, caseLabel: 'PLATFORMA DANYCH | ADTECH', caseTitle: 'Platforma danych reklamowych i przychodowych @ Fandom',
+caseBody: 'Dane o skuteczności reklam i przychodach z ~1,5 TB surowych logów dziennie, zamienione w samoobsługową analitykę, z której korzystają zespoły monetyzacji: która reklama zarobiła ile, gdzie i kiedy.',
+caseFacts: ['~1,5 TB/dzień - surowe logi reklamowe na produkcji', 'Self-service - analityka przychodów i reklam dla zespołów monetyzacji', 'Brand safety - dane zasilające reklamy dynamiczne'],
+cases: [{ cat: 'PLATFORMA AI | NARZĘDZIA WEWNĘTRZNE', title: 'Claude Plugins Marketplace @ Fandom', body: 'Firmowy marketplace pluginów do Claude Code - skille, hooki i serwery MCP, które każdy zespół instaluje jedną komendą.' }, { cat: 'AI | WIEDZA - W TOKU', title: 'AI Knowledge Base @ Fandom', body: 'Baza wiedzy LLM i warstwa semantyczna nad danymi firmy, dzięki którym agenci i ludzie dostają te same, zaufane odpowiedzi.' }, { cat: 'WCZEŚNIEJ | ONWELO', title: 'Migracja Teradata → Redshift', body: 'Hurtownia klienta przeniesiona do AWS, zweryfikowana tabela po tabeli.' }, { cat: 'WCZEŚNIEJ | ONWELO', title: 'Zautomatyzowana hurtownia serverless', body: 'Serverless ETL na Step Functions i Lambdzie, który sam podnosi się po błędach.' }],
+steps: ['Darmowa rozmowa, 45 min - opisujesz stack i problem, a ja mówię, od czego bym zaczął.', 'Zakres na piśmie w 3 dni robocze: pytanie, na które odpowiem, dostępy, których potrzebuję, rezultat i data końca.', 'Realizacja jako projekt o stałej długości albo w stawce dziennej - w niepełnym wymiarze i zdalnie, ustalone z góry.', 'Dostajesz pisemny raport z wnioskami i plan z priorytetami, który Twój zespół wykona sam.'],
+faq: [['Czy będziesz mieć na to czas?', 'Prowadzę niewiele projektów jednocześnie, a liczbę godzin i datę końca ustalamy na piśmie przed startem. Jeśli nie będę w stanie poświęcić Ci czasu, powiem to na rozmowie.'], ['Jak się rozliczamy?', 'Jako projekt o stałej długości albo w stawce dziennej - w niepełnym wymiarze i zdalnie, ustalone z góry.'], ['Co dostajemy na koniec?', 'Pisemny raport z wnioskami i plan z priorytetami, który Twój zespół wykona sam - bez uzależnienia ode mnie.'], ['Od czego zaczynasz?', 'Od darmowej 45-minutowej rozmowy. Zakres na piśmie dostajesz w ciągu 3 dni roboczych.'], ['Czy możemy zobaczyć, jak myślisz, zanim porozmawiamy?', 'Tak. Moje 51-minutowe wystąpienie o DataOps i kosztach pokazuje, którędy uciekają pieniądze w systemach danych na AWS. Nagranie jest na stronie głównej.']]
+},
+training: {
+name: 'Szkolenia i mentoring', who: 'zespołów i osób indywidualnych', line: 'Warsztaty i mentoring na Twoim stacku.',
+tag: 'Zespołów i osób indywidualnych',
+title: 'Twój zespół wdraża AI, a nie buduje dema',
+pitch: 'Uczę tego, co sam wdrażam - realne doświadczenie produkcyjne,',
+value: 'które daje solidne podstawy i praktyczne umiejętności.',
+proof: ['Prowadziłem 18-osobowy zespół akademii.', 'Mentoruję inżynierów w Fandomie.', 'Prelegent SysOps/DevOps Polska i AWS Community Day, współprowadzę dwie społeczności technologiczne.'],
+ends: 'Pakiety mentoringowe kończą się w ustalonym dniu. Przedłużasz tylko wtedy, gdy chcesz.',
+pains: ['Zespół widział już dema, ale nic nie trafiło na produkcję.', 'Ogólne kursy nie pasują do Waszego stacku ani danych.', 'Inżynier danych w zespole chce się rozwijać, a nie ma seniora, od którego mógłby się uczyć.', 'Zbliża się certyfikacja albo rozmowa architektoniczna.'],
+points: ['Warsztaty AWS + Claude dla zespołów inżynierskich', 'Mentoring 1:1 dla inżynierów danych', 'Kariera, architektura i przygotowanie do certyfikacji', 'Wystąpienia na meetupach i konferencjach'],
+proofHeading: 'Uczę tego, co wdrażam.',
+shot: false, caseLabel: 'WYSTĄPIENIE | SYSOPS/DEVOPS POLSKA #659 | 51 MIN', caseTitle: 'DataOps i koszty: operacyjne wyzwania danych',
+caseBody: 'Którędy uciekają pieniądze w systemach danych na AWS - i decyzje architektoniczne, które realnie zmieniają rachunek: układ S3, formaty plików, Iceberg i wybór compute. Na tej stronie nagranie odtwarza się w miejscu.',
+caseFacts: ['18 osób w zespołach akademii, które prowadziłem', 'Mentoring inżynierów w Fandomie', 'Prelegent: SysOps/DevOps Polska, AWS Community Day'],
+cases: [{ cat: 'WSPÓŁLIDER', title: 'Claude Community Poznan', body: 'Meetupy dla inżynierów budujących z Claude - agenci, MCP i Claude Code w prawdziwych zespołach.' }, { cat: 'WSPÓŁLIDER', title: 'AWS Poznan & Poland Community', body: 'Meetupy chmurowe oraz AWS Community Day - całodniowa konferencja polskiej społeczności AWS.' }],
+steps: ['Darmowa rozmowa, 45 min - ustalamy, co Ty albo Twój zespół macie umieć po szkoleniu.', 'Projektuję materiał pod Twój stack i Twoje realne dane, a nie pod uniwersalną prezentację.', 'Warsztaty trwają pół dnia; mentoring 1:1 to stały pakiet sesji, ustalony z góry.', 'Ćwiczenia, notatki i nagrania zostają u Ciebie.'],
+faq: [['Czy to będzie ogólne szkolenie?', 'Nie. Każdy warsztat powstaje na Twoim stacku i Twoich danych. Uczę tego, co wdrażam na produkcji, a materiały zostają u Ciebie.'], ['Jak wygląda format?', 'Warsztaty trwają pół dnia. Mentoring 1:1 to stały pakiet sesji, który kończy się w określonym dniu.'], ['Co zostaje u nas po szkoleniu?', 'Ćwiczenia, notatki i nagrania.'], ['Jakie tematy obejmujesz?', 'Warsztaty AWS i Claude dla zespołów inżynierskich, mentoring 1:1 dla inżynierów danych oraz karierę, architekturę i przygotowanie do certyfikacji.'], ['Dlaczego mam się uczyć od Ciebie?', 'Bo uczę tego, co wdrażam na produkcji. Prowadziłem 18-osobowy zespół akademii, mentoruję inżynierów w Fandomie i współprowadzę dwie społeczności technologiczne.']]
+}
+};
+const key = all[this.props.service] ? this.props.service : 'apps';
+const d = all[key];
+const s = Object.assign({}, d, { points: num(d.points), caseFacts: num(d.caseFacts), steps: num(d.steps), faq: faq(d.faq) });
+const others = Object.keys(all).filter((k) => k !== key).map((k) => ({ who: all[k].who.toUpperCase(), name: all[k].name, line: all[k].line }));
+return { s: s, others: others };
+}
+}
+</script>
+</body>
+</html>
